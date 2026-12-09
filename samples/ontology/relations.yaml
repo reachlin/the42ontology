@@ -1,0 +1,40 @@
+# Sample relations for testing.
+relations:
+  - id: knows
+    label: knows
+    domain: Person
+    range: Person
+    inverse: known_by
+  - id: known_by
+    label: known by
+    domain: Person
+    range: Person
+    inverse: knows
+  - id: works_at
+    label: works at
+    domain: Person
+    range: Organization
+    inverse: employs
+  - id: works_on
+    label: works on
+    domain: Person
+    range: Project
+    inverse: worked_on_by
+  - id: is_a
+    label: is a
+    domain: Thing
+    range: Thing
+    transitive: true
+  - id: located_in
+    label: located in
+    domain: Thing
+    range: Place
+    transitive: true
+  - id: studies
+    label: studies
+    domain: Person
+    range: Concept
+  - id: believes
+    label: believes
+    domain: Person
+    range: Concept

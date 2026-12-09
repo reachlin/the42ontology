@@ -1,0 +1,12 @@
+# Sample prompt dataset for smoke-testing the CLI, e.g.:
+#   ont chat "$(yq '.prompts[0].text' samples/prompts.yaml)"
+prompts:
+  - id: p1
+    label: quick fact
+    text: "Reply with exactly one sentence: what is an ontology?"
+  - id: p2
+    label: creative
+    text: "In one sentence, why is 42 a good name for an ontology project?"
+  - id: p3
+    label: code
+    text: "Write a one-line Python function that adds two numbers."

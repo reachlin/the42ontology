@@ -1,0 +1,25 @@
+[project]
+name = "the42ontology"
+version = "0.1.0"
+description = "Ontology system for AI agents — phase 1: OpenAI-compatible CLI with YAML session storage"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.12",
+    "openai>=1.40",
+    "PyYAML>=6.0",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+42cli = "the42ontology.cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

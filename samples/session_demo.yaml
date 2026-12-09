@@ -1,0 +1,15 @@
+# Sample chat session — seed it into the sessions dir with:
+#   cp samples/session_demo.yaml ~/.the42ontology/sessions/demo.yaml
+# then continue it:  42cli chat --session demo "another turn"
+# or inspect it:     42cli history --session demo
+session: demo
+model: qwen-plus
+created_at: "2026-12-09T07:30:00+00:00"
+updated_at: "2026-12-09T07:31:00+00:00"
+messages:
+  - role: system
+    content: You are a helpful assistant.
+  - role: user
+    content: "What is 42 famous for?"
+  - role: assistant
+    content: "42 is the Answer to the Ultimate Question of Life, the Universe, and Everything, from Douglas Adams' The Hitchhiker's Guide to the Galaxy."

@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+# runtime chat sessions inside sample storage (personal data)
+samples/ontology/sessions/
+
+# reference clone of an existing ontology system — never commit
+refer/
+
+# fork working clone (reachlin/auto-ontology) — separate repo, never commit
+auto-ontology/
+
+# playwright browser session artifacts
+.playwright-mcp/

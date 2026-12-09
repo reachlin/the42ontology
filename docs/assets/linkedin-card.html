@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Auto Ontology on China-cloud LLMs</title>
+<style>
+  :root {
+    --page: #0d0d0d;
+    --surface: #1a1a19;
+    --ink: #ffffff;
+    --ink-2: #c3c2b7;
+    --muted: #898781;
+    --gridline: #2c2c2a;
+    --blue: #3987e5;
+    --aqua: #199e70;
+    --good: #0ca30c;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 1500px; }
+  body {
+    background: var(--page);
+    background-image:
+      linear-gradient(var(--gridline) 1px, transparent 1px),
+      linear-gradient(90deg, var(--gridline) 1px, transparent 1px);
+    background-size: 48px 48px;
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    padding: 96px 88px 72px;
+  }
+  .kicker {
+    font-size: 24px; font-weight: 600; letter-spacing: 0.14em;
+    color: var(--muted); text-transform: uppercase;
+    margin-bottom: 36px;
+  }
+  h1 {
+    font-size: 118px; line-height: 1.02; font-weight: 700; letter-spacing: -0.02em;
+  }
+  h1 .accent { color: var(--blue); }
+  .subtitle {
+    font-size: 46px; line-height: 1.25; color: var(--ink-2);
+    font-weight: 500; margin-top: 28px; max-width: 980px;
+  }
+  .roles {
+    display: flex; gap: 20px; margin-top: 72px;
+  }
+  .role {
+    flex: 1; background: var(--surface); border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 16px; padding: 32px 30px 30px;
+  }
+  .role .tag {
+    font-size: 22px; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; margin-bottom: 14px;
+  }
+  .role .tag.b1 { color: var(--blue); }
+  .role .tag.b2 { color: var(--aqua); }
+  .role .tag.b3 { color: var(--ink-2); }
+  .role .model { font-size: 34px; font-weight: 650; line-height: 1.2; }
+  .role .detail { font-size: 24px; color: var(--muted); margin-top: 10px; line-height: 1.35; }
+  .kpis {
+    display: flex; gap: 20px; margin-top: 20px;
+  }
+  .kpi {
+    flex: 1; background: var(--surface); border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 16px; padding: 32px 30px 30px;
+  }
+  .kpi .value { font-size: 64px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.05; }
+  .kpi .value .check { color: var(--good); font-size: 44px; vertical-align: 6px; margin-right: 8px; }
+  .kpi .label { font-size: 24px; color: var(--muted); margin-top: 12px; line-height: 1.3; }
+  .kpi .label .ok { color: var(--good); font-weight: 600; }
+  .footer {
+    margin-top: auto; display: flex; justify-content: space-between; align-items: baseline;
+    border-top: 1px solid var(--gridline); padding-top: 32px;
+  }
+  .url { font-size: 32px; font-weight: 600; color: var(--ink); }
+  .hashtags { font-size: 24px; color: var(--muted); letter-spacing: 0.02em; }
+</style>
+</head>
+<body>
+  <div class="kicker">Open-source validation &nbsp;·&nbsp; December 2026</div>
+
+  <h1>Auto Ontology<br><span class="accent">×</span> China-cloud LLMs</h1>
+  <div class="subtitle">NVIDIA's Auto Ontology fork, validated end-to-end on DeepSeek and Qwen MaaS — zero NVIDIA NIM dependencies.</div>
+
+  <div class="roles">
+    <div class="role">
+      <div class="tag b1">Reasoning</div>
+      <div class="model">DeepSeek</div>
+      <div class="detail">deepseek-chat — ontology generation &amp; the text-to-SQL agent loop</div>
+    </div>
+    <div class="role">
+      <div class="tag b2">Embeddings</div>
+      <div class="model">Qwen MaaS</div>
+      <div class="detail">text-embedding-v3 — catalog &amp; semantic layer vectors</div>
+    </div>
+    <div class="role">
+      <div class="tag b3">Ontology</div>
+      <div class="model">51 terms</div>
+      <div class="detail">491 column attributes, auto-generated on the Wide World Importers sample</div>
+    </div>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi">
+      <div class="value"><span class="check">✓</span>$588.80</div>
+      <div class="label"><span class="ok">Verified</span> — same answer as NVIDIA's reference run, with the SQL to check it</div>
+    </div>
+    <div class="kpi">
+      <div class="value">0</div>
+      <div class="label">NVIDIA NIM dependencies — full pipeline on OpenAI-compatible endpoints</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="url">github.com/reachlin/auto-ontology</div>
+    <div class="hashtags">#opensource #ai #ontology #llm #deepseek</div>
+  </div>
+</body>
+</html>

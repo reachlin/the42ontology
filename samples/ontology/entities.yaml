@@ -1,0 +1,34 @@
+# Sample entities for testing.
+entities:
+  - id: person:lin
+    type: Person
+    label: "Lin Cai"
+    description: Backend/infra engineer.
+  - id: person:ada
+    type: Person
+    label: "Ada Lovelace"
+    description: Mathematician, first programmer.
+  - id: org:chowbus
+    type: Organization
+    label: Chowbus
+    description: Food delivery company.
+  - id: project:the42ontology
+    type: Project
+    label: the42ontology
+    description: Ontology system for AI agents.
+  - id: place:hq
+    type: Place
+    label: HQ
+    description: Main office.
+  - id: concept:ontology
+    type: Concept
+    label: Ontology
+    description: Formal representation of knowledge as concepts and relations.
+  - id: concept:42
+    type: Concept
+    label: "42"
+    description: The answer to life, the universe, and everything.
+  - id: concept:ontology_is_boring
+    type: Concept
+    label: "Ontology is boring"
+    description: A belief nobody studying 42 may hold (see axioms).

@@ -1,0 +1,19 @@
+# Sample axioms for testing: one inference rule, one constraint rule.
+#   $var placeholders match against entities; `infer` asserts, `forbid` is a negative constraint.
+axioms:
+  - id: ax-coworkers-know
+    description: Two people working on the same project know each other.
+    when:
+      all:
+        - [$a, works_on, $p]
+        - [$b, works_on, $p]
+    infer:
+      - [$a, knows, $b]
+
+  - id: ax-42-no-boredom
+    description: Anyone who studies 42 may not call ontology boring.
+    when:
+      all:
+        - [$p, studies, concept:42]
+    forbid:
+      - [$p, believes, concept:ontology_is_boring]
